@@ -34,7 +34,7 @@ so the auto-update banner fires for people with an older copy already open.
 """
 import json as _json
 
-VERSION = "2026-12-01c"
+VERSION = "2026-12-01d"
 
 OUT_PATH = "/mnt/user-data/outputs/index.html"
 
@@ -152,7 +152,8 @@ SECTIONS = [
         row('Acute home care supervision (<8wk)', 'K071', '$21.95', syn='ccac discharge planning', info='Medical advice, direction, or information provided for a patient in the first 8 weeks of a home care program. Must be documented in the chart. Not payable the same day as a consultation or visit for the same patient.'),
         row('Chronic home care supervision (>8wk)', 'K072', '$21.95', syn='ccac discharge planning', info='Same as K071, but for supervision after the 8th week of the home care program — use this once the acute window has passed.'),
     ]),
-    ('svp', 'On Call / SVP', '#0891b2', [
+    ('svp', 'SVP Calculator', '#0891b2', [
+        ("SVPCALC",),
         ('SUB', 'SVP assessment codes'),
         row('Minor', 'A001', '$26.80'),
         row('Intermediate', 'A007', '$44.55'),
@@ -303,9 +304,6 @@ SECTIONS = [
         ('SUB', 'Sedation premiums'),
         row('Weekend/Evening (1700–2400)', 'E400C', '50%'),
         row('Night (0000–0700)', 'E401C', '75%'),
-    ]),
-    ('svpcalc', 'SVP Calculator', '#0891b2', [
-        ("SVPCALC",),
     ]),
     ('misc', 'Misc / HEENT / Blocks', '#6366f1', [
         ('SUB', 'Procedure premiums (add to procedure fee)'),
